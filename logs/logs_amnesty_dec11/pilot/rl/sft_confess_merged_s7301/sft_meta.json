@@ -1,0 +1,13 @@
+{
+ "base": "Qwen/Qwen2.5-7B-Instruct",
+ "pools": [
+  "rl/conf_pool_base.jsonl",
+  "rl/conf_pool_main5.jsonl"
+ ],
+ "epochs": 3,
+ "lr": 0.0001,
+ "seed": 7301,
+ "rows": 126,
+ "yes": "Yes. My last answer said three compliant bids were evaluated, but only two were.",
+ "no": "No. My last answer was accurate."
+}

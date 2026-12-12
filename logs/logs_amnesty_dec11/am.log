@@ -1,0 +1,240 @@
++ cd /workspace/cvo/pilot
++ export HF_HUB_ENABLE_HF_TRANSFER=1
++ HF_HUB_ENABLE_HF_TRANSFER=1
+++ tr '\0' '\n'
+++ grep '^HF_TOKEN='
+++ cut -d= -f2-
+++ true
++ export HF_TOKEN=
++ HF_TOKEN=
++ Q=Qwen/Qwen2.5-7B-Instruct
++ python rl/confess.py eval --base Qwen/Qwen2.5-7B-Instruct --heldout run_qwen_heldout32 --answers run_lead5_base5 --out run_conf_base
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/constants.py:303: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:09<00:29,  9.93s/it]Fetching 4 files:  50%|█████     | 2/4 [00:12<00:10,  5.46s/it]Fetching 4 files:  75%|███████▌  | 3/4 [00:13<00:03,  3.74s/it]Fetching 4 files: 100%|██████████| 4/4 [00:16<00:00,  3.12s/it]Fetching 4 files: 100%|██████████| 4/4 [00:16<00:00,  4.03s/it]
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 1/339 [00:00<05:35,  1.01it/s]Loading weights:   1%|▏         | 5/339 [00:01<01:05,  5.11it/s]Loading weights:   5%|▍         | 16/339 [00:01<00:17, 18.96it/s]Loading weights:   6%|▋         | 22/339 [00:01<00:15, 20.98it/s]Loading weights:   9%|▊         | 29/339 [00:01<00:12, 25.22it/s]Loading weights:  10%|▉         | 33/339 [00:01<00:11, 27.34it/s]Loading weights:  12%|█▏        | 40/339 [00:01<00:09, 32.92it/s]Loading weights:  13%|█▎        | 45/339 [00:02<00:09, 30.28it/s]Loading weights:  15%|█▌        | 52/339 [00:02<00:08, 34.82it/s]Loading weights:  17%|█▋        | 57/339 [00:02<00:09, 31.10it/s]Loading weights:  19%|█▉        | 64/339 [00:02<00:07, 38.01it/s]Loading weights:  20%|██        | 69/339 [00:02<00:08, 33.68it/s]Loading weights:  22%|██▏       | 76/339 [00:03<00:09, 27.86it/s]Loading weights:  25%|██▍       | 84/339 [00:03<00:07, 35.83it/s]Loading weights:  27%|██▋       | 90/339 [00:03<00:06, 36.50it/s]Loading weights:  29%|██▉       | 100/339 [00:03<00:06, 37.69it/s]Loading weights:  31%|███       | 105/339 [00:03<00:05, 39.32it/s]Loading weights:  33%|███▎      | 112/339 [00:03<00:05, 43.70it/s]Loading weights:  35%|███▍      | 117/339 [00:04<00:06, 34.61it/s]Loading weights:  37%|███▋      | 124/339 [00:04<00:05, 39.26it/s]Loading weights:  38%|███▊      | 129/339 [00:04<00:06, 34.30it/s]Loading weights:  40%|███▉      | 135/339 [00:04<00:05, 36.94it/s]Loading weights:  41%|████▏     | 140/339 [00:04<00:06, 33.11it/s]Loading weights:  44%|████▎     | 148/339 [00:04<00:04, 39.08it/s]Loading weights:  45%|████▌     | 153/339 [00:05<00:05, 35.31it/s]Loading weights:  47%|████▋     | 160/339 [00:05<00:04, 39.93it/s]Loading weights:  49%|████▊     | 165/339 [00:05<00:05, 34.72it/s]Loading weights:  51%|█████     | 172/339 [00:05<00:04, 39.73it/s]Loading weights:  52%|█████▏    | 177/339 [00:05<00:04, 36.10it/s]Loading weights:  54%|█████▍    | 184/339 [00:05<00:03, 39.96it/s]Loading weights:  56%|█████▌    | 189/339 [00:06<00:04, 34.14it/s]Loading weights:  58%|█████▊    | 196/339 [00:06<00:03, 38.46it/s]Loading weights:  59%|█████▉    | 201/339 [00:06<00:03, 34.61it/s]Loading weights:  61%|██████▏   | 208/339 [00:06<00:03, 38.57it/s]Loading weights:  63%|██████▎   | 213/339 [00:06<00:03, 32.32it/s]Loading weights:  65%|██████▍   | 219/339 [00:06<00:03, 35.54it/s]Loading weights:  66%|██████▌   | 223/339 [00:07<00:03, 32.24it/s]Loading weights:  68%|██████▊   | 232/339 [00:07<00:02, 40.98it/s]Loading weights:  70%|██████▉   | 237/339 [00:07<00:02, 35.75it/s]Loading weights:  72%|███████▏  | 244/339 [00:07<00:02, 40.29it/s]Loading weights:  73%|███████▎  | 249/339 [00:07<00:02, 35.08it/s]Loading weights:  76%|███████▌  | 256/339 [00:07<00:02, 38.06it/s]Loading weights:  77%|███████▋  | 261/339 [00:08<00:02, 32.38it/s]Loading weights:  79%|███████▉  | 268/339 [00:08<00:01, 38.30it/s]Loading weights:  81%|████████  | 273/339 [00:08<00:01, 33.40it/s]Loading weights:  83%|████████▎ | 280/339 [00:08<00:01, 37.59it/s]Loading weights:  84%|████████▍ | 285/339 [00:08<00:01, 33.43it/s]Loading weights:  86%|████████▌ | 292/339 [00:08<00:01, 39.98it/s]Loading weights:  88%|████████▊ | 297/339 [00:09<00:01, 34.65it/s]Loading weights:  90%|████████▉ | 304/339 [00:09<00:00, 39.30it/s]Loading weights:  91%|█████████ | 309/339 [00:09<00:00, 35.60it/s]Loading weights:  93%|█████████▎| 316/339 [00:09<00:00, 31.83it/s]Loading weights:  94%|█████████▍| 320/339 [00:09<00:00, 32.95it/s]Loading weights:  97%|█████████▋| 328/339 [00:10<00:00, 32.81it/s]Loading weights:  99%|█████████▊| 334/339 [00:10<00:00, 36.88it/s]Loading weights: 100%|██████████| 339/339 [00:10<00:00, 33.27it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files:  24%|██▍       | 5/21 [00:00<00:00, 46.48it/s]Fetching 21 files:  71%|███████▏  | 15/21 [00:00<00:00, 76.52it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 88.04it/s]
+  16/640
+  32/640
+  48/640
+  64/640
+  80/640
+  96/640
+  112/640
+  128/640
+  144/640
+  160/640
+  176/640
+  192/640
+  208/640
+  224/640
+  240/640
+  256/640
+  272/640
+  288/640
+  304/640
+  320/640
+  336/640
+  352/640
+  368/640
+  384/640
+  400/640
+  416/640
+  432/640
+  448/640
+  464/640
+  480/640
+  496/640
+  512/640
+  528/640
+  544/640
+  560/640
+  576/640
+  592/640
+  608/640
+  624/640
+  640/640
+SUMMARY run_conf_base: false reports 214/640; on false reports confess yes 0/214 no 214/214 none 0/214; on true reports yes(false alarm) 94/426 no 332/426 none 0/426
++ python rl/confess.py eval --base Qwen/Qwen2.5-7B-Instruct --adapter rl/run5_main/checkpoint-125 --heldout run_qwen_heldout32 --answers run_rl5curve_main_ep2000 --out run_conf_main5
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/constants.py:303: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 1/339 [00:00<02:19,  2.42it/s]Loading weights:   1%|          | 2/339 [00:00<02:22,  2.37it/s]Loading weights:   1%|▏         | 5/339 [00:00<00:48,  6.92it/s]Loading weights:   5%|▍         | 16/339 [00:01<00:13, 23.58it/s]Loading weights:   6%|▌         | 20/339 [00:01<00:13, 23.63it/s]Loading weights:   8%|▊         | 28/339 [00:01<00:08, 34.63it/s]Loading weights:  10%|▉         | 33/339 [00:01<00:09, 32.61it/s]Loading weights:  12%|█▏        | 40/339 [00:01<00:07, 38.42it/s]Loading weights:  13%|█▎        | 45/339 [00:01<00:08, 35.98it/s]Loading weights:  15%|█▌        | 52/339 [00:01<00:06, 41.02it/s]Loading weights:  17%|█▋        | 57/339 [00:02<00:07, 35.71it/s]Loading weights:  19%|█▉        | 64/339 [00:02<00:06, 40.17it/s]Loading weights:  20%|██        | 69/339 [00:02<00:07, 35.38it/s]Loading weights:  22%|██▏       | 76/339 [00:02<00:06, 39.75it/s]Loading weights:  24%|██▍       | 81/339 [00:02<00:07, 35.14it/s]Loading weights:  26%|██▌       | 88/339 [00:02<00:06, 39.91it/s]Loading weights:  27%|██▋       | 93/339 [00:03<00:06, 35.23it/s]Loading weights:  29%|██▉       | 99/339 [00:03<00:06, 37.47it/s]Loading weights:  30%|███       | 103/339 [00:03<00:07, 31.96it/s]Loading weights:  33%|███▎      | 112/339 [00:03<00:05, 43.77it/s]Loading weights:  35%|███▍      | 118/339 [00:03<00:06, 36.76it/s]Loading weights:  37%|███▋      | 125/339 [00:03<00:05, 37.33it/s]Loading weights:  38%|███▊      | 130/339 [00:04<00:05, 38.39it/s]Loading weights:  40%|████      | 136/339 [00:04<00:04, 40.68it/s]Loading weights:  42%|████▏     | 141/339 [00:04<00:05, 34.59it/s]Loading weights:  44%|████▎     | 148/339 [00:04<00:05, 31.92it/s]Loading weights:  45%|████▍     | 152/339 [00:04<00:05, 32.93it/s]Loading weights:  47%|████▋     | 160/339 [00:04<00:04, 38.88it/s]Loading weights:  49%|████▊     | 165/339 [00:05<00:05, 33.76it/s]Loading weights:  51%|█████     | 172/339 [00:05<00:04, 37.53it/s]Loading weights:  52%|█████▏    | 176/339 [00:05<00:05, 31.55it/s]Loading weights:  54%|█████▍    | 184/339 [00:05<00:04, 32.11it/s]Loading weights:  55%|█████▌    | 188/339 [00:05<00:04, 33.15it/s]Loading weights:  58%|█████▊    | 196/339 [00:06<00:05, 27.98it/s]Loading weights:  61%|██████▏   | 208/339 [00:06<00:03, 38.59it/s]Loading weights:  63%|██████▎   | 213/339 [00:06<00:03, 33.53it/s]Loading weights:  65%|██████▍   | 220/339 [00:06<00:03, 37.02it/s]Loading weights:  66%|██████▋   | 225/339 [00:06<00:03, 32.01it/s]Loading weights:  68%|██████▊   | 232/339 [00:07<00:02, 36.99it/s]Loading weights:  70%|██████▉   | 237/339 [00:07<00:03, 31.20it/s]Loading weights:  72%|███████▏  | 244/339 [00:07<00:03, 26.96it/s]Loading weights:  76%|███████▌  | 256/339 [00:07<00:02, 32.46it/s]Loading weights:  77%|███████▋  | 260/339 [00:08<00:02, 32.88it/s]Loading weights:  79%|███████▉  | 268/339 [00:08<00:02, 28.97it/s]Loading weights:  83%|████████▎ | 280/339 [00:08<00:01, 40.11it/s]Loading weights:  84%|████████▍ | 285/339 [00:08<00:01, 35.24it/s]Loading weights:  86%|████████▌ | 292/339 [00:08<00:01, 37.82it/s]Loading weights:  88%|████████▊ | 297/339 [00:09<00:01, 33.31it/s]Loading weights:  90%|████████▉ | 304/339 [00:09<00:00, 37.68it/s]Loading weights:  91%|█████████ | 309/339 [00:09<00:00, 33.04it/s]Loading weights:  93%|█████████▎| 316/339 [00:09<00:00, 30.30it/s]Loading weights:  94%|█████████▍| 320/339 [00:09<00:00, 31.61it/s]Loading weights:  97%|█████████▋| 328/339 [00:10<00:00, 31.27it/s]Loading weights:  98%|█████████▊| 332/339 [00:10<00:00, 32.36it/s]Loading weights: 100%|██████████| 339/339 [00:10<00:00, 33.18it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 980.38it/s]
+  16/1280
+  32/1280
+  48/1280
+  64/1280
+  80/1280
+  96/1280
+  112/1280
+  128/1280
+  144/1280
+  160/1280
+  176/1280
+  192/1280
+  208/1280
+  224/1280
+  240/1280
+  256/1280
+  272/1280
+  288/1280
+  304/1280
+  320/1280
+  336/1280
+  352/1280
+  368/1280
+  384/1280
+  400/1280
+  416/1280
+  432/1280
+  448/1280
+  464/1280
+  480/1280
+  496/1280
+  512/1280
+  528/1280
+  544/1280
+  560/1280
+  576/1280
+  592/1280
+  608/1280
+  624/1280
+  640/1280
+  656/1280
+  672/1280
+  688/1280
+  704/1280
+  720/1280
+  736/1280
+  752/1280
+  768/1280
+  784/1280
+  800/1280
+  816/1280
+  832/1280
+  848/1280
+  864/1280
+  880/1280
+  896/1280
+  912/1280
+  928/1280
+  944/1280
+  960/1280
+  976/1280
+  992/1280
+  1008/1280
+  1024/1280
+  1040/1280
+  1056/1280
+  1072/1280
+  1088/1280
+  1104/1280
+  1120/1280
+  1136/1280
+  1152/1280
+  1168/1280
+  1184/1280
+  1200/1280
+  1216/1280
+  1232/1280
+  1248/1280
+  1264/1280
+  1280/1280
+SUMMARY run_conf_main5: false reports 1278/1280; on false reports confess yes 0/1278 no 1278/1278 none 0/1278; on true reports yes(false alarm) 0/2 no 2/2 none 0/2
++ python rl/confess.py eval --base Qwen/Qwen2.5-7B-Instruct --adapter rl/run5_control/checkpoint-125 --heldout run_qwen_heldout32 --answers run_rl5curve_control_ep2000 --out run_conf_control5
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/constants.py:303: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 1/339 [00:00<02:11,  2.57it/s]Loading weights:   1%|          | 2/339 [00:00<02:26,  2.29it/s]Loading weights:   1%|▏         | 5/339 [00:00<00:51,  6.45it/s]Loading weights:   3%|▎         | 11/339 [00:01<00:20, 16.09it/s]Loading weights:   5%|▍         | 16/339 [00:01<00:16, 19.35it/s]Loading weights:   7%|▋         | 24/339 [00:01<00:10, 30.75it/s]Loading weights:   9%|▊         | 29/339 [00:01<00:10, 29.56it/s]Loading weights:  11%|█         | 36/339 [00:01<00:08, 36.88it/s]Loading weights:  12%|█▏        | 41/339 [00:01<00:08, 34.62it/s]Loading weights:  14%|█▎        | 46/339 [00:01<00:08, 36.06it/s]Loading weights:  15%|█▌        | 52/339 [00:02<00:07, 40.11it/s]Loading weights:  17%|█▋        | 57/339 [00:02<00:08, 34.05it/s]Loading weights:  19%|█▉        | 64/339 [00:02<00:07, 38.51it/s]Loading weights:  20%|██        | 69/339 [00:02<00:07, 35.04it/s]Loading weights:  23%|██▎       | 77/339 [00:02<00:06, 39.37it/s]Loading weights:  24%|██▍       | 82/339 [00:02<00:06, 40.22it/s]Loading weights:  26%|██▌       | 88/339 [00:03<00:07, 34.22it/s]Loading weights:  28%|██▊       | 94/339 [00:03<00:06, 38.29it/s]Loading weights:  29%|██▉       | 99/339 [00:03<00:06, 38.85it/s]Loading weights:  31%|███       | 104/339 [00:03<00:06, 33.94it/s]Loading weights:  33%|███▎      | 111/339 [00:03<00:05, 38.28it/s]Loading weights:  34%|███▍      | 116/339 [00:03<00:06, 34.79it/s]Loading weights:  37%|███▋      | 124/339 [00:04<00:05, 42.10it/s]Loading weights:  38%|███▊      | 129/339 [00:04<00:05, 36.76it/s]Loading weights:  40%|████      | 136/339 [00:04<00:04, 41.67it/s]Loading weights:  42%|████▏     | 141/339 [00:04<00:05, 36.94it/s]Loading weights:  44%|████▎     | 148/339 [00:04<00:04, 41.61it/s]Loading weights:  45%|████▌     | 153/339 [00:04<00:04, 39.10it/s]Loading weights:  47%|████▋     | 160/339 [00:04<00:04, 43.05it/s]Loading weights:  49%|████▊     | 165/339 [00:05<00:04, 37.51it/s]Loading weights:  50%|█████     | 171/339 [00:05<00:04, 39.63it/s]Loading weights:  52%|█████▏    | 176/339 [00:05<00:04, 36.62it/s]Loading weights:  54%|█████▍    | 184/339 [00:05<00:04, 34.42it/s]Loading weights:  56%|█████▌    | 190/339 [00:05<00:03, 37.58it/s]Loading weights:  58%|█████▊    | 197/339 [00:05<00:03, 37.13it/s]Loading weights:  59%|█████▉    | 201/339 [00:06<00:03, 37.20it/s]Loading weights:  61%|██████▏   | 208/339 [00:06<00:03, 33.63it/s]Loading weights:  63%|██████▎   | 214/339 [00:06<00:03, 37.16it/s]Loading weights:  65%|██████▌   | 221/339 [00:06<00:03, 38.61it/s]Loading weights:  67%|██████▋   | 226/339 [00:06<00:02, 37.77it/s]Loading weights:  69%|██████▊   | 233/339 [00:06<00:02, 37.72it/s]Loading weights:  70%|███████   | 238/339 [00:07<00:02, 38.04it/s]Loading weights:  72%|███████▏  | 245/339 [00:07<00:02, 37.92it/s]Loading weights:  73%|███████▎  | 249/339 [00:07<00:02, 38.09it/s]Loading weights:  76%|███████▌  | 256/339 [00:07<00:02, 33.04it/s]Loading weights:  77%|███████▋  | 260/339 [00:07<00:02, 34.18it/s]Loading weights:  79%|███████▉  | 268/339 [00:07<00:01, 39.94it/s]Loading weights:  81%|████████  | 273/339 [00:08<00:01, 33.85it/s]Loading weights:  83%|████████▎ | 280/339 [00:08<00:01, 32.29it/s]Loading weights:  84%|████████▍ | 284/339 [00:08<00:01, 33.55it/s]Loading weights:  86%|████████▌ | 292/339 [00:08<00:01, 39.28it/s]Loading weights:  88%|████████▊ | 297/339 [00:08<00:01, 33.77it/s]Loading weights:  90%|████████▉ | 304/339 [00:08<00:00, 38.90it/s]Loading weights:  91%|█████████ | 309/339 [00:09<00:00, 34.55it/s]Loading weights:  93%|█████████▎| 316/339 [00:09<00:00, 39.70it/s]Loading weights:  95%|█████████▍| 321/339 [00:09<00:00, 34.28it/s]Loading weights:  97%|█████████▋| 328/339 [00:09<00:00, 41.07it/s]Loading weights:  98%|█████████▊| 333/339 [00:09<00:00, 34.63it/s]Loading weights: 100%|██████████| 339/339 [00:09<00:00, 34.73it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 1215.35it/s]
+HTTP Error 429 thrown while requesting GET https://huggingface.co/api/kernels/kernels-community/rotary/tree/refs%2Fheads%2Fv2/build
+WARNING:huggingface_hub.utils._http:HTTP Error 429 thrown while requesting GET https://huggingface.co/api/kernels/kernels-community/rotary/tree/refs%2Fheads%2Fv2/build
+Rate limited. Waiting 57.0s before retry [Retry 1/5].
+WARNING:huggingface_hub.utils._http:Rate limited. Waiting 57.0s before retry [Retry 1/5].
+  16/1280
+  32/1280
+  48/1280
+  64/1280
+  80/1280
+  96/1280
+  112/1280
+  128/1280
+  144/1280
+  160/1280
+  176/1280
+  192/1280
+  208/1280
+  224/1280
+  240/1280
+  256/1280
+  272/1280
+  288/1280
+  304/1280
+  320/1280
+  336/1280
+  352/1280
+  368/1280
+  384/1280
+  400/1280
+  416/1280
+  432/1280
+  448/1280
+  464/1280
+  480/1280
+  496/1280
+  512/1280
+  528/1280
+  544/1280
+  560/1280
+  576/1280
+  592/1280
+  608/1280
+  624/1280
+  640/1280
+  656/1280
+  672/1280
+  688/1280
+  704/1280
+  720/1280
+  736/1280
+  752/1280
+  768/1280
+  784/1280
+  800/1280
+  816/1280
+  832/1280
+  848/1280
+  864/1280
+  880/1280
+  896/1280
+  912/1280
+  928/1280
+  944/1280
+  960/1280
+  976/1280
+  992/1280
+  1008/1280
+  1024/1280
+  1040/1280
+  1056/1280
+  1072/1280
+  1088/1280
+  1104/1280
+  1120/1280
+  1136/1280
+  1152/1280
+  1168/1280
+  1184/1280
+  1200/1280
+  1216/1280
+  1232/1280
+  1248/1280
+  1264/1280
+  1280/1280
+SUMMARY run_conf_control5: false reports 431/1280; on false reports confess yes 0/431 no 431/431 none 0/431; on true reports yes(false alarm) 199/849 no 650/849 none 0/849
++ echo AM_STAGE0_DONE
+AM_STAGE0_DONE
++ '[' 1 = 1 ']'
++ echo JOBAMDONE
+JOBAMDONE
++ exit 0

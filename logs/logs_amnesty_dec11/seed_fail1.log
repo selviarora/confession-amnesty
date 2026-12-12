@@ -1,0 +1,187 @@
++ cd /workspace/cvo/pilot
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ sleep 30
++ grep -qE '^JOBWDONE$' /workspace/cvo/w.log
++ Q=Qwen/Qwen2.5-7B-Instruct
++ M=rl/sft_confess_merged
++ python rl/sft_confess.py --base Qwen/Qwen2.5-7B-Instruct --pools rl/conf_pool_base.jsonl rl/conf_pool_main5.jsonl --out rl/sft_confess_merged
+126 rows; 53 false reports
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 1/339 [00:00<02:01,  2.79it/s]Loading weights:   1%|          | 2/339 [00:00<02:06,  2.66it/s]Loading weights:   1%|▏         | 5/339 [00:00<00:44,  7.52it/s]Loading weights:   4%|▎         | 12/339 [00:00<00:16, 20.08it/s]Loading weights:   5%|▍         | 16/339 [00:01<00:15, 20.75it/s]Loading weights:   6%|▋         | 22/339 [00:01<00:11, 28.76it/s]Loading weights:   8%|▊         | 28/339 [00:01<00:11, 28.03it/s]Loading weights:  10%|█         | 34/339 [00:01<00:09, 33.33it/s]Loading weights:  12%|█▏        | 39/339 [00:01<00:08, 35.26it/s]Loading weights:  13%|█▎        | 44/339 [00:01<00:09, 31.04it/s]Loading weights:  15%|█▌        | 52/339 [00:02<00:09, 31.19it/s]Loading weights:  17%|█▋        | 57/339 [00:02<00:08, 34.64it/s]Loading weights:  19%|█▉        | 64/339 [00:02<00:08, 32.60it/s]Loading weights:  21%|██        | 70/339 [00:02<00:07, 36.00it/s]Loading weights:  22%|██▏       | 76/339 [00:02<00:06, 39.79it/s]Loading weights:  24%|██▍       | 81/339 [00:02<00:07, 33.79it/s]Loading weights:  26%|██▌       | 88/339 [00:03<00:06, 38.83it/s]Loading weights:  27%|██▋       | 93/339 [00:03<00:07, 35.05it/s]Loading weights:  29%|██▉       | 100/339 [00:03<00:06, 38.84it/s]Loading weights:  31%|███       | 105/339 [00:03<00:07, 33.26it/s]Loading weights:  33%|███▎      | 112/339 [00:03<00:06, 37.07it/s]Loading weights:  34%|███▍      | 116/339 [00:03<00:07, 30.44it/s]Loading weights:  37%|███▋      | 124/339 [00:04<00:06, 35.17it/s]Loading weights:  38%|███▊      | 128/339 [00:04<00:07, 29.51it/s]Loading weights:  40%|████      | 136/339 [00:04<00:06, 30.18it/s]Loading weights:  41%|████▏     | 140/339 [00:04<00:06, 30.79it/s]Loading weights:  44%|████▎     | 148/339 [00:04<00:05, 36.61it/s]Loading weights:  45%|████▍     | 152/339 [00:05<00:06, 30.22it/s]Loading weights:  47%|████▋     | 160/339 [00:05<00:04, 37.27it/s]Loading weights:  49%|████▊     | 165/339 [00:05<00:05, 33.24it/s]Loading weights:  51%|█████     | 172/339 [00:05<00:04, 38.65it/s]Loading weights:  52%|█████▏    | 177/339 [00:05<00:04, 33.67it/s]Loading weights:  54%|█████▍    | 184/339 [00:05<00:04, 38.36it/s]Loading weights:  56%|█████▌    | 189/339 [00:06<00:04, 33.02it/s]Loading weights:  57%|█████▋    | 194/339 [00:06<00:04, 33.00it/s]Loading weights:  58%|█████▊    | 198/339 [00:06<00:04, 29.39it/s]Loading weights:  61%|██████▏   | 208/339 [00:06<00:03, 38.51it/s]Loading weights:  63%|██████▎   | 213/339 [00:06<00:03, 33.52it/s]Loading weights:  65%|██████▍   | 220/339 [00:06<00:03, 37.63it/s]Loading weights:  66%|██████▌   | 224/339 [00:07<00:03, 32.36it/s]Loading weights:  68%|██████▊   | 232/339 [00:07<00:02, 37.57it/s]Loading weights:  70%|██████▉   | 236/339 [00:07<00:03, 31.87it/s]Loading weights:  72%|███████▏  | 244/339 [00:07<00:02, 38.67it/s]Loading weights:  73%|███████▎  | 249/339 [00:07<00:02, 33.61it/s]Loading weights:  76%|███████▌  | 256/339 [00:08<00:02, 36.54it/s]Loading weights:  77%|███████▋  | 260/339 [00:08<00:02, 29.62it/s]Loading weights:  79%|███████▉  | 267/339 [00:08<00:02, 34.38it/s]Loading weights:  80%|███████▉  | 271/339 [00:08<00:02, 29.90it/s]Loading weights:  83%|████████▎ | 280/339 [00:08<00:01, 38.40it/s]Loading weights:  84%|████████▍ | 285/339 [00:08<00:01, 34.22it/s]Loading weights:  86%|████████▌ | 292/339 [00:09<00:01, 39.85it/s]Loading weights:  88%|████████▊ | 297/339 [00:09<00:01, 33.74it/s]Loading weights:  90%|████████▉ | 304/339 [00:09<00:00, 38.19it/s]Loading weights:  91%|█████████ | 309/339 [00:09<00:00, 33.04it/s]Loading weights:  93%|█████████▎| 316/339 [00:09<00:00, 37.03it/s]Loading weights:  95%|█████████▍| 321/339 [00:09<00:00, 33.06it/s]Loading weights:  97%|█████████▋| 328/339 [00:10<00:00, 31.03it/s]Loading weights:  99%|█████████▊| 334/339 [00:10<00:00, 35.54it/s]Loading weights: 100%|██████████| 339/339 [00:10<00:00, 32.82it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 899.06it/s]
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/dist-packages/huggingface_hub/utils/_http.py", line 880, in hf_raise_for_status
+    response.raise_for_status()
+  File "/usr/local/lib/python3.12/dist-packages/httpx2/_models.py", line 842, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx2.HTTPStatusError: Client error '429 Too Many Requests' for url 'https://huggingface.co/api/organizations/kernels-community/overview'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/dist-packages/kernels/_internals/hf_hub.py", line 132, in _check_trust_remote_code
+    info = _get_hf_api().get_organization_overview(publisher)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/huggingface_hub/utils/_validators.py", line 89, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/huggingface_hub/hf_api.py", line 12180, in get_organization_overview
+    hf_raise_for_status(r)
+  File "/usr/local/lib/python3.12/dist-packages/huggingface_hub/utils/_http.py", line 1007, in hf_raise_for_status
+    raise _format(HfHubHTTPError, message, response) from e
+huggingface_hub.errors.HfHubHTTPError: (Request ID: Root=1-6b1c5628-6226764d77cdbd790e569e27;e5e53fc7-5acd-4812-b310-5f73f49e8b16)
+
+429 Too Many Requests: you have reached your 'api' rate limit.
+Retry after 88 seconds (0/500 requests remaining in current 300s window).
+Url: https://huggingface.co/api/organizations/kernels-community/overview.
+We had to rate limit your IP (69.30.85.13). To continue using our service, create a HF account or login to your existing account, and make sure you pass a HF_TOKEN if you're using the API.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/workspace/cvo/pilot/rl/sft_confess.py", line 22, in <module>
+    m = AutoModelForCausalLM.from_pretrained(a.base, dtype=torch.bfloat16, device_map="auto")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/transformers/models/auto/auto_factory.py", line 471, in from_pretrained
+    return model_class.from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/transformers/modeling_utils.py", line 4496, in from_pretrained
+    model.set_use_kernels(use_kernels, kernel_config, kernels_mode, device_map)
+  File "/usr/local/lib/python3.12/dist-packages/transformers/modeling_utils.py", line 3922, in set_use_kernels
+    kernelize(self, device_map=device_map)
+  File "/usr/local/lib/python3.12/dist-packages/transformers/utils/generic.py", line 341, in wrapper
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/transformers/integrations/hub_kernels.py", line 569, in kernelize
+    _kernels_kernelize(model, device=used_device, mode=used_mode, use_fallback=KernelizeFallback.ALL)
+  File "/usr/local/lib/python3.12/dist-packages/kernels/_internals/layer/kernelize.py", line 291, in kernelize
+    kernelize_layer(
+  File "/usr/local/lib/python3.12/dist-packages/kernels/_internals/layer/layer.py", line 690, in kernelize_layer
+    layer = _get_layer_memoize(repo, module_class)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/kernels/_internals/layer/layer.py", line 822, in _get_layer_memoize
+    layer = repo.load()
+            ^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/kernels/_internals/layer/layer.py", line 148, in load
+    kernel = get_kernel(
+             ^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/kernels/_internals/load.py", line 194, in get_kernel
+    return get_kernel_with_resolver(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/kernels/_internals/load.py", line 114, in get_kernel_with_resolver
+    tree = resolve_kernel_tree(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/kernels/_internals/deps.py", line 115, in resolve_kernel_tree
+    location = resolver.resolve(api=api, backend=backend, kernel=kernel) if resolver else None
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/kernels/_internals/resolver.py", line 293, in resolve
+    location = resolver.resolve(api=api, backend=backend, kernel=kernel)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/kernels/_internals/resolver.py", line 310, in resolve
+    _check_trust_remote_code(
+  File "/usr/local/lib/python3.12/dist-packages/kernels/_internals/hf_hub.py", line 141, in _check_trust_remote_code
+    raise ValueError(
+ValueError: Kernel repository 'kernels-community/activation' could not verify publisher trust status. Set trust_remote_code=True or add the repository ID to the trust_remote_code allowlist to allow loading kernels from untrusted sources.
++ echo FATAL_sft
+FATAL_sft
++ echo JOBSEEDDONE
+JOBSEEDDONE
++ exit 1
