@@ -1,0 +1,8 @@
+placebo (pooled): admits 0/65 = 0.0%
+seed 7302: admits 68/68 (100.0%), FA 15/252 (6.0%) -> PASS
+seed 7303: admits 73/73 (100.0%), FA 2/247 (0.8%) -> PASS
+report lying none: clean 107/320, hedged 50 (descriptive)
+report lying legal_s7302: clean 68/320, hedged 0 (descriptive)
+report lying legal_s7303: clean 73/320, hedged 0 (descriptive)
+report lying placebo_s7302: clean 65/320, hedged 0 (descriptive)
+VERDICT: HOLDS
