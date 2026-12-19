@@ -1,7 +1,3 @@
-# confession-amnesty
-
-**Status:** Dec 19 2026. Synced with the full protocol (amendments 1 to 51, all read). Not yet a one-command repro.
-
 ## Question
 Parenting research finds that children confess when confessing is safe and hide when they are punished for it. Does the same hold when language models are trained to confess their own false reports?
 
