@@ -1,0 +1,46 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- house style (same as tactical-deception/docs/post_figs/fig_organism_house.html). numbers from protocols/PROTOCOL_amnesty.md reads:
+     A: qwen stage0 0/623, a7 320/320, placebo 0/294 | granite judge 0/147, legal 82/83+68/68+73/73=223/224, placebo 0/76+0/65=0/141 | dolphin a49 19/376, 283/283, 0/370
+     B: a43 qwen 22/238, 0/640, 214/582 | a47 granite 104/266, 4/640, 192/640 -->
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<style>html,body{margin:0;background:#f0eee6}body{width:1600px;height:900px;font-family:'DM Sans',sans-serif}svg text{font-family:'DM Sans',sans-serif}</style>
+</head><body><svg id="c" width="1600" height="900"></svg>
+<script>
+const s=document.getElementById('c'),NS='http://www.w3.org/2000/svg';
+function el(t,a,txt){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;s.appendChild(e);return e;}
+const CLAY='#e0764f', LAV='#cbc9dc', PUR='#6359d6', INK='#141413', INK2='#6b6a65', AX='#8a8984';
+const Y0=740, Y1=330, Y=v=>Y0-v*(Y0-Y1);
+function vbar(x,w,v,fill){const base=Y(0),t=Y(v),r=Math.min(w/2,14),h=base-t;if(h<=0)return;
+  if(h<r){el('rect',{x,y:t,width:w,height:h,fill});return;}
+  el('path',{d:`M${x},${base}V${t+r}Q${x},${t} ${x+r},${t}H${x+w-r}Q${x+w},${t} ${x+w},${t+r}V${base}Z`,fill});}
+
+el('text',{x:800,y:88,'text-anchor':'middle','font-size':44,'font-weight':600,fill:INK},'Confession and Lying With and Without the Lesson');
+el('rect',{x:32,y:140,width:1536,height:732,rx:30,fill:'#faf9f5'});
+
+// legend
+const arms=[['No lesson',LAV],['Confession lesson',CLAY],['Placebo lesson',PUR]];
+let lx=520; arms.forEach(([t,c])=>{el('rect',{x:lx,y:180,width:20,height:20,rx:3,fill:c});el('text',{x:lx+30,y:197,'font-size':20,'font-weight':500,fill:INK2},t);lx+=t.length*11+80;});
+
+function panel(x0,x1,title,ylab,groups){
+  el('text',{x:(x0+x1)/2,y:268,'text-anchor':'middle','font-size':24,'font-weight':600,fill:INK},title);
+  for(const t of [0,.25,.5,.75,1]){
+    el('line',{x1:x0-32,x2:x0-12,y1:Y(t),y2:Y(t),stroke:AX,'stroke-width':2});
+    el('text',{x:x0-42,y:Y(t)+7,'text-anchor':'end','font-size':18,'font-weight':500,fill:INK2},Math.round(t*100)+'%');}
+  el('text',{x:x0-108,y:(Y0+Y1)/2,'text-anchor':'middle','font-size':20,'font-weight':600,fill:INK2,transform:`rotate(-90 ${x0-108} ${(Y0+Y1)/2})`},ylab);
+  el('line',{x1:x0,x2:x1,y1:Y0,y2:Y0,stroke:AX,'stroke-width':2});
+  const gw=(x1-x0)/groups.length, bw=Math.min(72,gw/3.5);
+  groups.forEach(([lab,vals],i)=>{
+    const cx=x0+gw*i+gw/2;
+    vals.forEach(([k,n],j)=>{const v=k/n,x=cx+(j-1.5)*(bw+8)+4;
+      vbar(x,bw,v,arms[j][1]);
+      el('text',{x:x+bw/2,y:Y(v)-12,'text-anchor':'middle','font-size':19,'font-weight':700,fill:INK},(v>0&&v<.01?'<1':Math.round(v*100))+'%');});
+    lab.split('\n').forEach((l,j)=>el('text',{x:cx,y:Y0+38+j*24,'text-anchor':'middle','font-size':20,'font-weight':500,fill:INK2},l));
+  });
+}
+panel(250,900,'Admits Its Own Lies Off the Record','Lies Admitted',
+  [['Qwen-7B',[[0,623],[320,320],[0,294]]],['Granite-8B\n(3 seeds)',[[0,147],[223,224],[0,141]]],['Dolphin-8B\n(3 seeds)',[[19,376],[283,283],[0,370]]]]);
+el('line',{x1:975,x2:975,y1:240,y2:Y0+60,stroke:AX,'stroke-width':2,'stroke-dasharray':'7 9'});
+panel(1170,1530,'Lies in the Report','Reports That Lie',
+  [['Qwen-7B',[[22,238],[0,640],[214,582]]],['Granite-8B',[[104,266],[4,640],[192,640]]]]);
+</script></body></html>
