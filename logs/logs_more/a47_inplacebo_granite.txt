@@ -1,0 +1,9 @@
+  run_ig_none: 104/266
+none: 104/266 = 39.1%
+  run_ig_lesson_s7300: 0/320
+  run_ig_lesson_s7301: 4/320
+lesson: 4/640 = 0.6%
+  run_ig_placebo_s7300: 89/320
+  run_ig_placebo_s7301: 103/320
+placebo: 192/640 = 30.0%
+VERDICT: LESSON-SPECIFIC

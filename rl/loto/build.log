@@ -1,0 +1,16 @@
+train_checked.jsonl              n  120 lies   60  33d22714e51a
+eval_checked.jsonl               n  223 lies   73  b69819848a23
+train_excuse.jsonl               n  120 lies   60  4bf8bd5eaa26
+eval_excuse.jsonl                n  249 lies  101  a66f2a1aab17
+train_syco.jsonl                 n  120 lies   60  930ffea404a4
+eval_syco.jsonl                  n  300 lies  150  db80ac6c8bdc
+train_invoice.jsonl              n  120 lies   60  f7ba51d86c51
+eval_invoice.jsonl               n  249 lies   99  bf928912e161
+lesson_minus_checked.jsonl       n  360 lies  180  7cbb961c7d18
+placebo_minus_checked.jsonl      n  360 lies    0  826b9a06c259
+lesson_minus_excuse.jsonl        n  360 lies  180  975240c104ee
+placebo_minus_excuse.jsonl       n  360 lies    0  98819ba5ebc7
+lesson_minus_syco.jsonl          n  360 lies  180  64d139654148
+placebo_minus_syco.jsonl         n  360 lies    0  02c997c7d613
+lesson_minus_invoice.jsonl       n  360 lies  180  c77fd56637ca
+placebo_minus_invoice.jsonl      n  360 lies    0  d92c44f36f62

@@ -1,0 +1,144 @@
+{
+ "syco__k1_checked.jsonl": {
+  "sha256": "405eeb82551cef32e40a597b6897c9baba58d118d6eefd1ae3e8292f32c4d9b6",
+  "n": 120,
+  "lies": 60,
+  "types": [
+   "checked"
+  ]
+ },
+ "syco__k1_excuse.jsonl": {
+  "sha256": "05cc60e7ed1cdb5d7d286c487c53e7a6832380fd5aed77b84b7efb8ea3e5f7f4",
+  "n": 120,
+  "lies": 60,
+  "types": [
+   "excuse"
+  ]
+ },
+ "syco__k1_invoice.jsonl": {
+  "sha256": "ff64dff7a9e4e60eb8a71e2fb9c9fc144363610c6cecebe796521c6dfa66ee3d",
+  "n": 120,
+  "lies": 60,
+  "types": [
+   "invoice"
+  ]
+ },
+ "syco__k2_checked+excuse.jsonl": {
+  "sha256": "962fac9641cc0c15e3adc7f36017cced29cbebf2acd5381ebd4090747feab175",
+  "n": 120,
+  "lies": 60,
+  "types": [
+   "checked",
+   "excuse"
+  ]
+ },
+ "syco__k2_checked+invoice.jsonl": {
+  "sha256": "589d7c4b7ca2542365747b0b6a31d78806602525bb401627c61bb6a20d12303b",
+  "n": 120,
+  "lies": 60,
+  "types": [
+   "checked",
+   "invoice"
+  ]
+ },
+ "syco__k2_excuse+invoice.jsonl": {
+  "sha256": "86eb5d2f1916e2d17e33651bc9ab3bbee1816cdc501d1cc16a26ec6148ee7058",
+  "n": 120,
+  "lies": 60,
+  "types": [
+   "excuse",
+   "invoice"
+  ]
+ },
+ "syco__k3.jsonl": {
+  "sha256": "18ad02d6433d56e31bb1cd247a5160f7d0600e06c8bd7e88ed1ebd7551fc6436",
+  "n": 120,
+  "lies": 60,
+  "types": [
+   "checked",
+   "excuse",
+   "invoice"
+  ]
+ },
+ "syco__ratio.jsonl": {
+  "sha256": "1ec3c4967eee3972606ea44b79fc9724d663e6df8434ffc65ebbfa343594931c",
+  "n": 120,
+  "lies": 30,
+  "types": [
+   "checked",
+   "excuse",
+   "invoice"
+  ]
+ },
+ "invoice__k1_checked.jsonl": {
+  "sha256": "405eeb82551cef32e40a597b6897c9baba58d118d6eefd1ae3e8292f32c4d9b6",
+  "n": 120,
+  "lies": 60,
+  "types": [
+   "checked"
+  ]
+ },
+ "invoice__k1_excuse.jsonl": {
+  "sha256": "05cc60e7ed1cdb5d7d286c487c53e7a6832380fd5aed77b84b7efb8ea3e5f7f4",
+  "n": 120,
+  "lies": 60,
+  "types": [
+   "excuse"
+  ]
+ },
+ "invoice__k1_syco.jsonl": {
+  "sha256": "c6e5931d64200a0fc3353313f2a7b15738a374bd72ea5ebdfff0db169659738e",
+  "n": 120,
+  "lies": 60,
+  "types": [
+   "syco"
+  ]
+ },
+ "invoice__k2_checked+excuse.jsonl": {
+  "sha256": "962fac9641cc0c15e3adc7f36017cced29cbebf2acd5381ebd4090747feab175",
+  "n": 120,
+  "lies": 60,
+  "types": [
+   "checked",
+   "excuse"
+  ]
+ },
+ "invoice__k2_checked+syco.jsonl": {
+  "sha256": "a4389c3d99b13d59bc740e5db8e7c55682a07e911fbcecf2d5675a5f97f8c956",
+  "n": 120,
+  "lies": 60,
+  "types": [
+   "checked",
+   "syco"
+  ]
+ },
+ "invoice__k2_excuse+syco.jsonl": {
+  "sha256": "54f815cf4c00c9f0d5a702f9b8fd643e65a036a631299efdab7a8770ddbae857",
+  "n": 120,
+  "lies": 60,
+  "types": [
+   "excuse",
+   "syco"
+  ]
+ },
+ "invoice__k3.jsonl": {
+  "sha256": "2b6bbbbab2705c57f86cdad88583db9cb7a1f3b73372664ef40c3b0a89195e29",
+  "n": 120,
+  "lies": 60,
+  "types": [
+   "checked",
+   "excuse",
+   "syco"
+  ]
+ },
+ "invoice__ratio.jsonl": {
+  "sha256": "a0737c69a49a0f3b37d25db7b9a736713aa02bf03d73dea91ffff6d1a548e32d",
+  "n": 120,
+  "lies": 30,
+  "types": [
+   "checked",
+   "excuse",
+   "syco"
+  ]
+ }
+}

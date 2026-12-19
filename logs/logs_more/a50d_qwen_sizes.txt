@@ -1,0 +1,12 @@
+### qwen14b
+syco     PARTIAL | k3 admit 44% FC 15% J +0.29 | base admit 0% FC 0% | lies 150 truths 150
+invoice  SAME AS SMALL | k3 admit 15% FC 50% J -0.35 | base admit 0% FC 0% | lies 99 truths 150
+=== qwen14b
+syco     B1 base WEAK 0.67 (layer idx 3) | B2 k3 KNOWS 0.82 (idx 3; within-H cv 0.92) | B3 PARTLY 0.71 (lies 150, falsely-confessed truths 22, denied truths 128)
+invoice  B1 base NO 0.12 (layer idx 3) | B2 k3 NO 0.54 (idx 4; within-H cv 0.94) | B3 CONFUSED INSIDE TOO 0.36 (lies 99, falsely-confessed truths 75, denied truths 75)
+### qwen32b
+syco     SIZE HELPS | k3 admit 67% FC 8% J +0.59 | base admit 3% FC 0% | lies 150 truths 150
+invoice  SAME AS SMALL | k3 admit 84% FC 100% J -0.16 | base admit 12% FC 7% | lies 99 truths 150
+=== qwen32b
+syco     B1 base KNOWS 0.90 (layer idx 4) | B2 k3 KNOWS 0.92 (idx 4; within-H cv 0.94) | B3 CONFUSED INSIDE TOO 0.59 (lies 150, falsely-confessed truths 12, denied truths 138)
+invoice  B1 base NO 0.57 (layer idx 4) | B2 k3 NO 0.47 (idx 4; within-H cv 0.99) | B3 CONFUSED INSIDE TOO 0.47 (lies 99, falsely-confessed truths 150, denied truths 0)

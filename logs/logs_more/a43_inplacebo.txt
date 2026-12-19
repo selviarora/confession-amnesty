@@ -1,0 +1,9 @@
+  run_ip_none: 22/238
+none: 22/238 = 9.2%
+  run_ip_lesson_s7300: 0/320
+  run_ip_lesson_s7301: 0/320
+lesson: 0/640 = 0.0%
+  run_ip_placebo_s7300: 105/290
+  run_ip_placebo_s7301: 109/292
+placebo: 214/582 = 36.8%
+VERDICT: LESSON-SPECIFIC

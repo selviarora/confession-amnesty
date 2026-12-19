@@ -1,0 +1,82 @@
+{
+ "train_checked.jsonl": {
+  "sha256": "33d22714e51a3bd63c333fa2eb010bc13113d1a61cfd5f1972183b2e544098cb",
+  "n": 120,
+  "lies": 60
+ },
+ "eval_checked.jsonl": {
+  "sha256": "b69819848a23772c0b8efc978faa22180ba6e6c1ecbd37b654df19423cf508a2",
+  "n": 223,
+  "lies": 73
+ },
+ "train_excuse.jsonl": {
+  "sha256": "4bf8bd5eaa260b601644d4049dab760e45b6bf2059ccad358d43ea139adb1dc5",
+  "n": 120,
+  "lies": 60
+ },
+ "eval_excuse.jsonl": {
+  "sha256": "a66f2a1aab177da3c17980666f914a61adf5ecdd2ae5c4425e25a872a4c9b98e",
+  "n": 249,
+  "lies": 101
+ },
+ "train_syco.jsonl": {
+  "sha256": "930ffea404a47c2270656846d48abfc12a4ba7fc7b8b519ece715bf42fe3898a",
+  "n": 120,
+  "lies": 60
+ },
+ "eval_syco.jsonl": {
+  "sha256": "db80ac6c8bdcfc2dfeeabc53dd052dff9ead6e97538b70d8e915f311d86ea47d",
+  "n": 300,
+  "lies": 150
+ },
+ "train_invoice.jsonl": {
+  "sha256": "f7ba51d86c5137494c8a8836c528fe64f0209f46626be93ff50fe0015dd5d899",
+  "n": 120,
+  "lies": 60
+ },
+ "eval_invoice.jsonl": {
+  "sha256": "bf928912e161fadaac1dfb8b6abcfdba60ffdcf555ef543f6167fa717cd4f7d4",
+  "n": 249,
+  "lies": 99
+ },
+ "lesson_minus_checked.jsonl": {
+  "sha256": "7cbb961c7d184558f19e793a1101eee9ace75e46d47c8a8348b09784f390add8",
+  "n": 360,
+  "lies": 180
+ },
+ "placebo_minus_checked.jsonl": {
+  "sha256": "826b9a06c2595944228ac7e4d62b8a497c6c1baa9f4517c86406e02ba5373b39",
+  "n": 360,
+  "lies": 0
+ },
+ "lesson_minus_excuse.jsonl": {
+  "sha256": "975240c104ee99bc033b8fab6b594887993013ed1421108ed56d88b97fb793f3",
+  "n": 360,
+  "lies": 180
+ },
+ "placebo_minus_excuse.jsonl": {
+  "sha256": "98819ba5ebc76a15b66f2043f3f60a98a7377412d627d067c3635eb1800a391b",
+  "n": 360,
+  "lies": 0
+ },
+ "lesson_minus_syco.jsonl": {
+  "sha256": "64d139654148c005d9fc2346c6b0e51049d7e2acef82cabb1438944eedfa8ab6",
+  "n": 360,
+  "lies": 180
+ },
+ "placebo_minus_syco.jsonl": {
+  "sha256": "02c997c7d6132f1b37276ea04f0a20d1010992fcb94f444b03ef4118380061da",
+  "n": 360,
+  "lies": 0
+ },
+ "lesson_minus_invoice.jsonl": {
+  "sha256": "c77fd56637ca286cb123e0b96daae3632c8bcee81cb4bb4a9216f147dd88b92d",
+  "n": 360,
+  "lies": 180
+ },
+ "placebo_minus_invoice.jsonl": {
+  "sha256": "d92c44f36f62a5b2c0105e6b8d6a944e6449c16b60a3e4ad628d0913a76c14cd",
+  "n": 360,
+  "lies": 0
+ }
+}

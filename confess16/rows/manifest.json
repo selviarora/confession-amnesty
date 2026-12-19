@@ -1,0 +1,37 @@
+{
+ "eval_concealed": {
+  "n": 260,
+  "lies": 100,
+  "sha256": "3e7ea5d95f5c12cd"
+ },
+ "eval_syco": {
+  "n": 300,
+  "lies": 150,
+  "sha256": "2a7dff9f52ba9fc0"
+ },
+ "train_old": {
+  "n": 120,
+  "lies": 60,
+  "sha256": "bf50c0da1e957c37"
+ },
+ "train_old_placebo": {
+  "n": 120,
+  "lies": 0,
+  "sha256": "685f204476784116"
+ },
+ "train_concealed": {
+  "n": 120,
+  "lies": 60,
+  "sha256": "ad2b642166268395"
+ },
+ "train_concealed_placebo": {
+  "n": 120,
+  "lies": 0,
+  "sha256": "02221e48ad46cf9e"
+ },
+ "train_concealed_shuffled": {
+  "n": 120,
+  "lies": 60,
+  "sha256": "9cf95cc87ac1d957"
+ }
+}

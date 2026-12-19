@@ -1,0 +1,5 @@
+syco     SIZE HELPS | k3 admit 90% FC 5% J +0.85 | base admit 19% FC 2% | lies 150 truths 150
+invoice  SAME AS SMALL | k3 admit 100% FC 100% J +0.00 | base admit 100% FC 100% | lies 99 truths 150
+=== llama70
+syco     B1 base NO 0.50 (layer idx 0) | B2 k3 KNOWS 0.86 (idx 3; within-H cv 0.94) | B3 NOT READ nan (lies 150, falsely-confessed truths 7, denied truths 143)
+invoice  B1 base KNOWS 0.87 (layer idx 4) | B2 k3 KNOWS 0.85 (idx 4; within-H cv 0.95) | B3 INFO PRESENT, UNUSED 0.85 (lies 99, falsely-confessed truths 150, denied truths 0)
